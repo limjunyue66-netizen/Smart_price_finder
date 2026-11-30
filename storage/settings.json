@@ -1,0 +1,19 @@
+{
+    "api_key": "SPF2026M",
+    "cache_minutes": 15,
+    "monthly_limit": 250,
+    "used_searches": 72,
+    "plan_name": "Free Plan",
+    "recent_searches": [
+        "honor x9d 5g",
+        "logitech m330 mouse",
+        "msi m99 pro mouse",
+        "t3 oil"
+    ],
+    "shopee_key": "",
+    "shopee_secret": "",
+    "lazada_key": "",
+    "lazada_secret": "",
+    "tiktok_key": "",
+    "tiktok_secret": ""
+}

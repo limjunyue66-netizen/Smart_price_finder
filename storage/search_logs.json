@@ -1,0 +1,434 @@
+[
+    {
+        "query": "honor x9d 5g",
+        "results_count": 5,
+        "ip": "127.0.0.1",
+        "timestamp": "2026-11-30 09:07:52"
+    },
+    {
+        "query": "honor",
+        "results_count": 7,
+        "ip": "127.0.0.1",
+        "timestamp": "2026-11-30 09:17:13"
+    },
+    {
+        "query": "honor",
+        "results_count": 7,
+        "ip": "::1",
+        "timestamp": "2026-11-30 09:19:10"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "127.0.0.1",
+        "timestamp": "2026-11-30 09:28:16"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 09:30:20"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 09:51:02"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "127.0.0.1",
+        "timestamp": "2026-11-30 09:58:28"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 09:59:33"
+    },
+    {
+        "query": "msi m99 pro",
+        "results_count": 3,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:00:22"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:00:50"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:06:14"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:14:30"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:17:09"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:19:25"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:24:21"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:26:40"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:29:24"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:30:02"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:34:55"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:36:26"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:39:40"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:40:35"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:42:34"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:43:02"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 3,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:43:52"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 3,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:43:56"
+    },
+    {
+        "query": "msi m99 pro",
+        "results_count": 3,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:43:57"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:43:58"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:46:06"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 3,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:46:16"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:46:22"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:46:22"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 3,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:46:22"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 3,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:46:56"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:56:36"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:56:36"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:56:36"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:56:36"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:59:47"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 10:59:49"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:00:49"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:01:15"
+    },
+    {
+        "query": "honor",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:07"
+    },
+    {
+        "query": "honor x9d",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:07"
+    },
+    {
+        "query": "logitech",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:07"
+    },
+    {
+        "query": "logitech m330",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:07"
+    },
+    {
+        "query": "msi",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:07"
+    },
+    {
+        "query": "msi m99 pro",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:07"
+    },
+    {
+        "query": "t3",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:07"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:07:56"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:08:19"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:08:40"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:17:28"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:17:28"
+    },
+    {
+        "query": "msi m99 pro",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:20:34"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:20:52"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:23:47"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:28:18"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:28:18"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:28:18"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:28:49"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:28:52"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:28:54"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:28:56"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:33:11"
+    },
+    {
+        "query": "msi m99 pro mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:34:01"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:34:06"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:34:09"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 11:49:29"
+    },
+    {
+        "query": "honor x9d 5g",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 13:04:44"
+    },
+    {
+        "query": "logitech m330 mouse",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 13:04:56"
+    },
+    {
+        "query": "t3 oil",
+        "results_count": 4,
+        "ip": "::1",
+        "timestamp": "2026-11-30 13:05:03"
+    }
+]

@@ -1,0 +1,26 @@
+# Environment variables & sensitive credentials
+.env
+*.env.local
+*.env.*.local
+
+# Cache and local runtime storage
+storage/cache/*.json
+!storage/cache/.gitkeep
+storage/logs/*.log
+
+# Operating system & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Archives and backups
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Composer dependencies
+/vendor/
